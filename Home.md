@@ -7,3 +7,5 @@ Welcome to the NienLuan wiki!
 [Understanding the HTTP Live Streaming Architecture ](https://developer.apple.com/documentation/http_live_streaming/understanding_the_http_live_streaming_architecture)
 
 [ffserver](https://trac.ffmpeg.org/wiki/ffserver)
+
+[live stream youtube from raspberry camera](https://videos.cctvcamerapros.com/raspberry-pi/ip-camera-raspberry-pi-youtube-live-video-streaming-server.html)
